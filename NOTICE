@@ -2,7 +2,8 @@ NOTICE
 
 This repository is not entirely original work.
 
-boston.csv is the Boston housing dataset distributed with scikit-learn, and
+boston.csv is the Boston house-price data of Harrison and Rubinfeld (1978),
+from the UCI/StatLib housing archive, formerly bundled with scikit-learn.
 regmodel.pkl and scaling.pkl are build outputs. The MIT license applies to the
 code only.
 

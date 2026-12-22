@@ -23,8 +23,8 @@ the 13 fields and press **Predict**.
 - `regmodel.pkl`, `scaling.pkl` - the trained `LinearRegression` and
   `StandardScaler`, saved with scikit-learn 1.1.3
 - `Linear Regression ML Implementation.ipynb` - the notebook that trained them
-- `boston.csv` - the Boston housing dataset; see `NOTICE`, it is not covered by
-  the license
+- `boston.csv` - the training data; `app.py` does not read it. See `NOTICE`: it is
+  not covered by the license
 - `Dockerfile` - an image that runs the app
 
 The pickles were saved with scikit-learn 1.1.3. Loading them with a current
