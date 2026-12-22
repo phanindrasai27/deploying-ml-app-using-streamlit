@@ -1,0 +1,11 @@
+NOTICE
+
+This repository is not entirely original work.
+
+boston.csv is the Boston housing dataset distributed with scikit-learn, and
+regmodel.pkl and scaling.pkl are build outputs. The MIT license applies to the
+code only.
+
+Nothing in this repository grants a license to third-party material it
+contains or depends on. Where a third party's terms apply, those terms govern
+that material.
